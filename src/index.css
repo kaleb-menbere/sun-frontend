@@ -1,0 +1,93 @@
+/* Import Bootstrap first */
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+/* Custom CSS */
+:root {
+  --primary-blue: #0066cc;
+  --secondary-blue: #00a8e8;
+  --accent-orange: #ff6b35;
+  --dark-blue: #003366;
+  --light-gray: #f8f9fa;
+}
+
+/* Custom styles */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+.section-padding {
+  padding: 80px 0;
+}
+
+.section-title {
+  color: var(--dark-blue);
+  position: relative;
+  padding-bottom: 15px;
+  margin-bottom: 40px;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 60px;
+  height: 3px;
+  background-color: var(--accent-orange);
+}
+
+/* Hero Section */
+.hero-bg {
+  background: linear-gradient(rgba(0, 51, 102, 0.85), rgba(0, 102, 204, 0.85));
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+/* Navbar */
+.navbar-brand h4 {
+  color: var(--dark-blue) !important;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: var(--primary-blue);
+  border-color: var(--primary-blue);
+  padding: 12px 30px;
+}
+
+.btn-primary:hover {
+  background-color: var(--dark-blue);
+  border-color: var(--dark-blue);
+}
+
+/* Cards */
+.card {
+  border: none;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Footer */
+.footer {
+  background-color: var(--dark-blue);
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .section-padding {
+    padding: 40px 0;
+  }
+  
+  .hero-bg {
+    min-height: auto;
+    padding: 60px 0;
+  }
+}
